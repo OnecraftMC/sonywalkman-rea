@@ -50,3 +50,9 @@ stand-in is built into `server.py` and is not required for the pages to render.
 - The live site has no `/robots.txt` or `/sitemap.xml`; both return 404 here too.
 - `?_rsc=` responses are replayed from the capture; dynamic states that were not
   captured fall back to a 404 and the client does a full page load.
+
+## Local customization
+
+- `public/_custom/hide-section2-images.css` hides all images in the home page's
+  second section (`section.logo-reveal`) via a single `display: none` rule linked
+  from `public/index.html`. Delete that `<link>` line to restore the original look.

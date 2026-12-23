@@ -1,0 +1,4 @@
+/* Mirror customization: hide every image inside the second section (.logo-reveal). */
+.logo-reveal img {
+  display: none !important;
+}
